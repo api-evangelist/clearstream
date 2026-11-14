@@ -30,7 +30,7 @@ accessModel:
   - rate-limits
   - security
   - sandbox
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 created: '2024-01-15'
 modified: '2026-09-05'
@@ -338,6 +338,8 @@ common:
   url: https://www.clearstream.com/clearstream-en/res-library/key-documents/clearstream-fee-schedule-1274812
 - type: Roadmap
   url: https://www.clearstream.com/clearstream-en/res-library/releases-and-initiatives
+- type: DataProcessing
+  url: privacy/clearstream-privacy-policy.yml
 maintainers:
 - FN: Kin Lane
   email: kin@apievangelist.com
